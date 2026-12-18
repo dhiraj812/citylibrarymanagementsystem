@@ -1,0 +1,51 @@
+book_id,title,author,genre,availability
+B001,The Great Gatsby,F. Scott Fitzgerald,Fiction,Available
+B002,To Kill a Mockingbird,Harper Lee,Fiction,Available
+B003,1984,George Orwell,Fiction,Available
+B004,Pride and Prejudice,Jane Austen,Fiction,Available
+B005,Jane Eyre,Charlotte Bronte,Fiction,Available
+B006,Dune,Frank Herbert,Science Fiction,Available
+B007,Foundation,Isaac Asimov,Science Fiction,Available
+B008,Neuromancer,William Gibson,Science Fiction,Available
+B009,The Martian,Andy Weir,Science Fiction,Available
+B010,Ender's Game,Orson Scott Card,Science Fiction,Available
+B011,The Hobbit,J.R.R. Tolkien,Fantasy,Available
+B012,A Game of Thrones,George R.R. Martin,Fantasy,Available
+B013,The Name of the Wind,Patrick Rothfuss,Fantasy,Available
+B014,Harry Potter and the Philosopher's Stone,J.K. Rowling,Fantasy,Available
+B015,Murder on the Orient Express,Agatha Christie,Mystery,Available
+B016,The Hound of the Baskervilles,Arthur Conan Doyle,Mystery,Available
+B017,Gone Girl,Gillian Flynn,Mystery,Available
+B018,The Girl with the Dragon Tattoo,Stieg Larsson,Mystery,Available
+B019,Sapiens,Yuval Noah Harari,Non-Fiction,Available
+B020,Atomic Habits,James Clear,Non-Fiction,Available
+B021,Outliers,Malcolm Gladwell,Non-Fiction,Available
+B022,Freakonomics,Steven Levitt and Stephen Dubner,Non-Fiction,Available
+B023,A Brief History of Time,Stephen Hawking,Science,Available
+B024,The Selfish Gene,Richard Dawkins,Science,Available
+B025,Cosmos,Carl Sagan,Science,Available
+B026,A Short History of Nearly Everything,Bill Bryson,Science,Available
+B027,"Guns, Germs, and Steel",Jared Diamond,History,Available
+B028,1776,David McCullough,History,Available
+B029,The Silk Roads,Peter Frankopan,History,Available
+B030,SPQR,Mary Beard,History,Available
+B031,Steve Jobs,Walter Isaacson,Biography,Available
+B032,Educated,Tara Westover,Biography,Available
+B033,Becoming,Michelle Obama,Biography,Available
+B034,Long Walk to Freedom,Nelson Mandela,Biography,Available
+B035,"Thinking, Fast and Slow",Daniel Kahneman,Psychology,Available
+B036,The Body Keeps the Score,Bessel van der Kolk,Psychology,Available
+B037,Quiet,Susan Cain,Psychology,Available
+B038,Emotional Intelligence,Daniel Goleman,Psychology,Available
+B039,The 7 Habits of Highly Effective People,Stephen R. Covey,Self-Help,Available
+B040,Deep Work,Cal Newport,Self-Help,Available
+B041,The Power of Habit,Charles Duhigg,Self-Help,Available
+B042,Mindset,Carol S. Dweck,Self-Help,Available
+B043,Clean Code,Robert C. Martin,Technology,Available
+B044,The Pragmatic Programmer,David Thomas and Andrew Hunt,Technology,Available
+B045,The Design of Everyday Things,Don Norman,Technology,Available
+B046,The Great Gatsby,F. Scott Fitzgerald,Fiction,Available
+B047,Dune,Frank Herbert,Science Fiction,Available
+B048,The Hobbit,J.R.R. Tolkien,Fantasy,Available
+B049,Sapiens,Yuval Noah Harari,Non-Fiction,Available
+B050,Steve Jobs,Walter Isaacson,Biography,Available
